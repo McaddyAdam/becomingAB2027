@@ -11,3 +11,4 @@ The Photos section uses the following original image files, in display order:
 To swap a gallery image manually, replace the corresponding file while keeping its name and format. The page displays each image directly from this folder and does not resize or recompress the originals.
 
 The invitation artwork is `IV1.jpg` (traditional) and `IV2.jpg` (church). `ring.gif` is the animation shown with the church invitation.
+
